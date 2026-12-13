@@ -26,7 +26,7 @@ export const Profile = () => {
             console.log(error)
         })
 
-        axios.get('https://api.ipgeolocation.io/ipgeo?apiKey=bc8a4e8294694ead8e9f70a461c6035b')
+        axios.get(`https://api.ipgeolocation.io/ipgeo?apiKey=${import.meta.env.VITE_IPGEOLOCATION_KEY}`)
         .then(res => {
             let locationData=res.data.city +', '+ res.data.country_name
             setFlag(res.data.country_flag)

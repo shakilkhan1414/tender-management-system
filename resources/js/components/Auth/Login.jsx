@@ -4,8 +4,8 @@ import { useRef,useState, useEffect } from 'react'
 
 export const Login = () => {
 
-    const [email,setEmail]=useState('khan.shakil.1414@gmail.com')
-    const [password,setPassword]=useState('shakil123')
+    const [email,setEmail]=useState('')
+    const [password,setPassword]=useState('')
 
     const [emailError,setEmailError]=useState('')
     const [passwordError,setPasswordError]=useState('')

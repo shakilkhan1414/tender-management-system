@@ -22,21 +22,6 @@ Route::get('/', function () {
 
 });
 
-Route::get('api',function(){
-
-    $tender=Tender::with(['submittedBy','refferedTo'])->get();
-    $json_string = json_encode($tender, JSON_PRETTY_PRINT);
-    echo "<pre>$json_string</pre>";
-    echo "<br>";
-    echo "<hr>";
-    echo "<br>";
-    $users=User::with('userType')->get();
-        $json_string = json_encode($users, JSON_PRETTY_PRINT);
-
-    echo "<pre>$json_string</pre>";
-
-});
-
 Route::get('symlink',function(){
     $targetFolder = $_SERVER['DOCUMENT_ROOT'].'/storage/app/public';
     $linkFolder = $_SERVER['DOCUMENT_ROOT'].'/public/storage';
